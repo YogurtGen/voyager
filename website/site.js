@@ -12,8 +12,8 @@
   const aButton = document.querySelector(".demo-a");
   const bButton = document.querySelector(".demo-b");
   const captions = {
-    home: "A familiar home for your local library. Controller Lab is included.",
-    pair: "Scan the lobby QR. Approve each phone on the PC. Everyone gets their own slot.",
+    home: "Voyager’s disc collection. The public build starts with Controller Lab; add games from your own installations.",
+    pair: "The Voyager pairing screen. Scan the QR in your own app, then approve each phone on the PC. This screenshot is a preview.",
     lab: "A small, interactive illustration of Controller Lab. Try the phone controls below.",
   };
   let activeView = "home";
